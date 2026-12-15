@@ -34,8 +34,13 @@ fully deterministic.
 
 The claim underneath the joke is gravitational time dilation: a clock
 higher up, farther from Earth's centre, genuinely ticks slightly faster
-than one lower down. The effect across one standing person is absurdly
-small — which is exactly the excuse.
+than one lower down, so the direction in the line is literally correct.
+The magnitude is the punchline's accomplice — across roughly 1.7 metres
+from feet to head the fractional rate difference is only about
+2×10⁻¹⁶, or on the order of ten picoseconds gained per day. The brain
+was not meaningfully early and the shoes were not meaningfully late;
+that absurd gap between "technically true" and "actually an excuse" is
+exactly what the line is selling.
 
 ---
 
